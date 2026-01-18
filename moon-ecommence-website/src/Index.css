@@ -1,0 +1,144 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap");
+
+
+:root {
+  --font-display: "Cormorant Garamond", serif;
+  --font-body: "Inter", sans-serif;
+/* colors */
+  --color-dark: #3b3a45;
+  --color-peach: #f2d4b6;
+  --color-brown: #c49a7a;
+
+  --neutral-900: #1f1f23;
+  --neutral-700: #4a4a52;
+  --neutral-500: #9a9aa3;
+  --neutral-300: #e5e5ea;
+  --neutral-100: #fafafa;
+  --white: #ffffff;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--neutral-900);
+  background: var(--white);
+}
+
+.hero-image,
+.category-img,
+.promo-image,
+.story-image,
+.blog-image,
+.product-img {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 500;
+}
+
+.h12 { font-size: 96px; line-height: 96px; }
+.h11 { font-size: 72px; line-height: 72px; }
+.h10 { font-size: 60px; line-height: 60px; }
+.h9  { font-size: 48px; line-height: 48px; }
+.h8  { font-size: 36px; line-height: 40px; }
+.h7  { font-size: 30px; line-height: 36px; }
+.h6  { font-size: 24px; line-height: 32px; }
+
+.p-lg { font-size: 18px; line-height: 28px; }
+.p-md { font-size: 16px; line-height: 24px; }
+.p-sm { font-size: 14px; line-height: 20px; }
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 60px;
+  width: 100%;
+  background: #fff;
+}
+
+.logo {
+  font-family: "Cormorant Garamond", serif;
+}
+
+.nav a {
+  margin: 0 16px;
+  text-decoration: none;
+  color: #000;
+}
+
+.icons {
+  display: flex;
+  gap: 12px;
+  font-size: 16px;
+}
+
+.footer {
+  background: #3b3a45;
+  color: #fff;
+  padding: 80px 60px 40px;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 80px;
+}
+
+.footer-logo {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.footer-brand p {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-bottom: 16px;
+  max-width: 300px;
+}
+
+.footer-btn {
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+  padding: 10px 16px;
+  font-size: 12px;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 60px;
+}
+
+.footer-links h4 {
+  font-size: 12px;
+  margin-bottom: 16px;
+}
+
+.footer-links p {
+  font-size: 13px;
+  opacity: 0.8;
+  margin-bottom: 10px;
+}
+
+.footer-bottom {
+  margin-top: 60px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  text-align: center;
+  font-size: 12px;
+  opacity: 0.7;
+}
+

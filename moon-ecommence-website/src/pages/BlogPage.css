@@ -1,0 +1,121 @@
+.blog-hero {
+  display: grid;
+  grid-template-columns: 55% 45%;
+}
+
+.blog-hero-image {
+  background: #ccc;
+  height: 420px;
+}
+
+.blog-hero-text {
+  padding: 80px;
+}
+
+.blog-hero-text h2 {
+  margin-bottom: 16px;
+}
+
+.blog-content {
+  display: grid;
+  grid-template-columns: 70% 30%;
+  gap: 40px;
+  padding: 80px 60px;
+}
+
+.posts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+.post-card {
+  margin-bottom: 20px;
+}
+
+.post-image {
+  height: 220px;
+  background: #e0e0e0;
+  margin-bottom: 12px;
+}
+
+.post-meta {
+  font-size: 12px;
+  color: #888;
+  display: flex;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.post-card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.post-card p {
+  font-size: 14px;
+  color: #666;
+}
+
+.pagination {
+  grid-column: span 2;
+  display: flex;
+  gap: 12px;
+  margin-top: 40px;
+}
+
+.pagination span {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  font-size: 12px;
+}
+
+.pagination .active {
+  background: #3b3a45;
+  color: #fff;
+}
+
+.sidebar {
+  padding-left: 20px;
+}
+
+.search {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  margin-bottom: 32px;
+}
+
+.sidebar-section {
+  margin-bottom: 40px;
+}
+
+.sidebar-section h4 {
+  margin-bottom: 16px;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.popular-post {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.thumb {
+  width: 60px;
+  height: 60px;
+  background: #ddd;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tags span {
+  border: 1px solid #ccc;
+  padding: 6px 10px;
+  font-size: 12px;
+}

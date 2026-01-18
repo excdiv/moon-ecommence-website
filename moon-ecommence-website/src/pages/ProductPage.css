@@ -1,0 +1,184 @@
+.product-page {
+  padding: 40px 60px 100px;
+}
+
+.breadcrumb {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 40px;
+}
+
+.product-main {
+  display: grid;
+  grid-template-columns: 55% 45%;
+  gap: 60px;
+}
+
+.product-gallery .main-image {
+  height: 480px;
+  background: #eee;
+  margin-bottom: 16px;
+}
+
+.thumbs {
+  display: flex;
+  gap: 10px;
+}
+
+.thumb {
+  width: 70px;
+  height: 70px;
+  background: #ddd;
+}
+
+.product-info h1 {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.rating {
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.rating span {
+  margin-left: 8px;
+  color: #777;
+}
+
+.stock {
+  margin-left: 16px;
+  color: #9a6c4a;
+}
+
+.price {
+  font-size: 20px;
+  margin: 20px 0;
+}
+
+.price .old {
+  margin-left: 10px;
+  color: #999;
+  text-decoration: line-through;
+}
+
+.colors p {
+  margin-bottom: 8px;
+}
+
+.color-options {
+  display: flex;
+  gap: 10px;
+}
+
+.color-options span {
+  width: 20px;
+  height: 20px;
+  background: #ccc;
+}
+
+.actions {
+  display: flex;
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.qty {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+}
+
+.qty button {
+  padding: 6px 10px;
+  border: none;
+  background: transparent;
+}
+
+.qty span {
+  padding: 0 12px;
+}
+
+.add-cart {
+  flex: 1;
+  background: #3b3a45;
+  color: #fff;
+  border: none;
+}
+
+.buy-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.buy-now {
+  flex: 1;
+  border: 1px solid #333;
+  background: transparent;
+}
+
+.wish {
+  width: 44px;
+  border: 1px solid #333;
+  background: transparent;
+}
+
+.share {
+  display: flex;
+  gap: 10px;
+  font-size: 13px;
+  margin-bottom: 24px;
+}
+
+.accordion p {
+  padding: 12px 0;
+  border-top: 1px solid #eee;
+}
+
+.similar {
+  margin-top: 100px;
+}
+
+.similar h2 {
+  margin-bottom: 40px;
+}
+
+.similar-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.product-card {
+  text-align: center;
+}
+
+.product-img {
+  height: 260px;
+  background: #eee;
+  margin-bottom: 16px;
+}
+
+.product-card h4 {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.product-card span {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.product-card p {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 12px;
+}
+
+.product-card button {
+  padding: 10px 20px;
+  border: 1px solid #333;
+  background: transparent;
+  font-size: 12px;
+}

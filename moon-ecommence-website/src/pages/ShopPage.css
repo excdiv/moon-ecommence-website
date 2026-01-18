@@ -1,0 +1,129 @@
+.shop-page {
+  padding: 40px 60px 80px;
+  font-family: "Georgia", serif;
+}
+
+.breadcrumb {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 20px;
+}
+
+.shop-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 40px;
+}
+
+.sort span {
+  margin-left: 6px;
+}
+
+.shop-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 40px;
+}
+
+.shop-sidebar {
+  border-right: 1px solid #eee;
+  padding-right: 30px;
+}
+
+.filter {
+  margin-bottom: 30px;
+}
+
+.filter h4 {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.filter label {
+  display: block;
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.colors {
+  display: flex;
+  gap: 10px;
+}
+
+.colors span {
+  width: 14px;
+  height: 14px;
+  background: #ccc;
+  display: inline-block;
+}
+
+.shop-products {
+  width: 100%;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.product-card {
+  text-align: center;
+}
+
+.product-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+
+.product-img {
+  height: 260px;
+  background: #eee;
+  margin-bottom: 16px;
+}
+
+.product-card h4 {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.price {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.product-card p {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 12px;
+}
+
+.product-card button {
+  padding: 10px 20px;
+  border: 1px solid #333;
+  background: transparent;
+  font-size: 12px;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 60px;
+}
+
+.pagination span {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  font-size: 12px;
+}
+
+.pagination .active {
+  background: #3b3a45;
+  color: #fff;
+}
